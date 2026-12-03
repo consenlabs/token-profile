@@ -1,0 +1,8 @@
+{
+  "name": "Tether",
+  "symbol": "USDT",
+  "decimals": 6,
+  "website": "https://usdpayai.com",
+  "description": " is a TRC20 token on TRON.",
+  "contract": "TEy4VVFurvzCEbrFj8Scur9M35hGxyopsj"
+}
