@@ -1,0 +1,19 @@
+{
+  "symbol": "VRIA",
+  "address": "0x2AbE412185365e04BA3998C894Fc616Ee58E8b89",
+  "overview": {
+    "en": "Vestria (VRIA) is the utility token for Proof of Clarity on BNB Smart Chain. Fixed supply of 1,000,000,000 VRIA, owner-less BEP-20 contract, single PancakeSwap V3 VRIA/USDC market and a static six-band demand ladder.",
+    "zh": "Vestria (VRIA) 是 BNB Smart Chain 上 Proof of Clarity 的实用型代币，固定总量 1,000,000,000 VRIA。"
+  },
+  "email": "media@vestrionis.io",
+  "website": "https://vestrionis.io/",
+  "whitepaper": "https://vestrionis.io/vestria-whitepaper.pdf",
+  "state": "NORMAL",
+  "published_on": "2026-12-19",
+  "links": {
+    "github": "https://github.com/vestrionis/vestria-contracts",
+    "blog": "https://vestrionis.substack.com/",
+    "medium": "https://medium.com/@media_63612",
+    "reddit": "https://www.reddit.com/user/Vestrionis"
+  }
+}
